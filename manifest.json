@@ -1,10 +1,10 @@
 {
-  "versao": "1.1.11",
+  "versao": "1.1.12",
   "arquivo": "CteExtrator.exe",
-  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.11/CteExtrator.exe",
-  "tamanho": 83883375,
-  "sha256": "336b34df0e0d41f69b6b049f9c6edd6372dedae4c8df8cbff98acb13bfe8378f",
-  "publicadoEm": "2026-12-28T12:35:34Z",
-  "notas": "Login pelo navegador dentro do Extrator (WebView2), com suporte a verificacao em duas etapas: sem abrir outro navegador e sem fechar ou alterar o seu Chrome. Corrige o login que falhava na 1.1.10 porque o Chrome 159 nao entrega mais cookies de uma copia do perfil. Mantem atualizacao assinada, licenca proprietaria e ofuscacao. Detalhes no LEIA-ME-1.1.11.txt.",
-  "assinatura": "KpkaN/frKUrXkTOMtq7Q6Cb9F/5K4H8OYolNCPrd52/6vJcZmmfU8kOJVUSAk5eOFN8xi9S\u002BoIxgfojmWjsvibwPR8eCYmv181Da6OplR\u002BxZZCxND9h3qTDlotfGDNJfgt4D1CnmIABPHO7dj7fjaRUSm\u002Bxg45ofVe1jn3yOZk\u002BCzP5y3weWgKlMa8AuLwSX3whb7BTbGDEFDQYyem4hIwBmcRfyV9wMe0J79SNZkb8UnpjuLGy3TszxmkFmu2Eo\u002BIzifKH69yELIkx2BJyN4/TpxRUZlhJ7vkx5Sn7KGXeRrbcmXAqt16HjkUPq9oc8jD8MRkywoz0wlm9Imc2OW9ti67AAzaAOQftda1FJmky9ve2NrIJJjfkMKxRooio4HO/jQ1ZhPTJn4\u002BFnfmbzbPf7z9LnQ73RzNlSNtOSX1yjeu0ZxVl3X/r/sWKUQyDC7uLUkp1Uc9i/Sk/qVo7/UArH6\u002BNwpm2VO7\u002Btle5WU/AHWKqKWcdEvahjD5d8roPO"
+  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.12/CteExtrator.exe",
+  "tamanho": 83903302,
+  "sha256": "fa4eae8e068881736a77fe41479179c2c6fb610c9b582a95703694505ba44afc",
+  "publicadoEm": "2026-12-28T13:01:07Z",
+  "notas": "Login e uso do Portal e do QIVE no seu proprio Google Chrome, pela extensao Ponte Extrator CTE (instalada uma vez em chrome://extensions, modo do desenvolvedor, carregar sem compactacao): a chamada roda na aba do proprio site no Chrome, com a sua sessao e a sua verificacao em duas etapas. O Extrator nao le nem copia cookies, nao abre outro navegador e nao fecha nem altera o seu Chrome. O login pelo WebView2 e a sessao guardada por DPAPI foram removidos; o WebView2 fica so no painel web de acompanhamento. Detalhes e passo a passo no LEIA-ME-1.1.12.txt.",
+  "assinatura": "bSHRRTf5JoBaSvKW0/MJ9uwmTRuSLSb\u002BQ2v62IPNY3dM73jn6\u002BLDMdb6HG8Ot9O4hBPsiNxMO/7k1sa3j0wVzZi7fYPxebUSk3HTHV/uvI9lDTLMA0U6g5qAUOKFBVTiWIi34LO4nLsdLkMhh/QakWhwXSO3NZ6dAFPs9xvFZl9tZtBl6sgmFs\u002BHIt6PrPm8Dxa9/Q4vd00VVDtkSpKmwMtLgc8CFFLGGX8NnMtXwddm6IOOWUrg3fPP\u002BUDZoeadqtIqfdR\u002B03vyLdsDdafaPvMfc6GgMYpLhRfxuxz/akUgkbN4kzHo7oMwQbQe68i7GHaAD0Lme8WrkswpiXeMy\u002BYeMwpgpq8JGpAhXq\u002B9h/93IUGqqzg7PLxCZTW6VuIWvtpYjWJhd2nXNG\u002BUj1PkDH2rgW8ZBZanabkCX1GUXIUeWDcIW6vNAiJj4WC/Boyl38ULCFDnmiDjThkLAwb1cnRsefpYV361kE1ewJHy3nn8anT\u002BNNKsYuL5pMwKf3PE"
 }
