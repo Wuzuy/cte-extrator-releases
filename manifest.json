@@ -1,10 +1,10 @@
 {
-  "versao": "1.1.10",
+  "versao": "1.1.11",
   "arquivo": "CteExtrator.exe",
-  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.10/CteExtrator.exe",
-  "tamanho": 83908065,
-  "sha256": "10f0a1f08eb628c5076da7d910a035b9667fecc823f9b71b90d2f71e26817aeb",
-  "publicadoEm": "2026-12-28T10:34:48Z",
-  "notas": "Login pelo Chrome que voce ja usa: sem abrir outra janela do navegador; a copia do perfil e atualizada a partir do seu Chrome (com confirmacao e abas restauradas) e o Portal/QIVE abrem no proprio Chrome. Mantem atualizacao assinada, licenca proprietaria e ofuscacao. Detalhes no LEIA-ME-1.1.10.txt.",
-  "assinatura": "tasvbXuDgo5a3nV7uNMGOVFPelgTwDJBonlyN23I7IxnhkdQSHqvEativLZwjGoAEBVpDrWA\u002BcpqPU2htW1i/LIM5/fwrnCU3HrG5nYMutpDTMw534If3EHJeFBWvkOh4vfik\u002BOX/LfKmxni\u002BxiOyaBNCwZ8NU9m\u002BDR\u002BW094xKxMeInPKrPkkqsE65mrdRCUryI6LqemocQkhm/JMJ07nzI0FpMyaitaquaWxrlfSeBf7AscAb9LI/\u002BdkOKpwSjvDapbmVvvYuS07bFFFusLnsc3vwyXPQErqleqro1jefCgoKflKeNiejaeHW7FaiKYREh9/200dOqLo84Z0UDGUWAf1df4wFJpi3Gw5AbyypodNrwYoTbWEHcUiJfBtP5cDFVXrsdpXErZ6\u002B1rVB8GZ/6CXni/APSLA2tz2q91HdQn98n7faAe9zEr/J5syJ63xMTgvdNpL\u002BIQfJMrKP/YbgISmH3ohcxmD6RiaDkBePeHong7Gbmzw0ZqNJH0z\u002B49"
+  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.11/CteExtrator.exe",
+  "tamanho": 83883375,
+  "sha256": "336b34df0e0d41f69b6b049f9c6edd6372dedae4c8df8cbff98acb13bfe8378f",
+  "publicadoEm": "2026-12-28T12:35:34Z",
+  "notas": "Login pelo navegador dentro do Extrator (WebView2), com suporte a verificacao em duas etapas: sem abrir outro navegador e sem fechar ou alterar o seu Chrome. Corrige o login que falhava na 1.1.10 porque o Chrome 159 nao entrega mais cookies de uma copia do perfil. Mantem atualizacao assinada, licenca proprietaria e ofuscacao. Detalhes no LEIA-ME-1.1.11.txt.",
+  "assinatura": "KpkaN/frKUrXkTOMtq7Q6Cb9F/5K4H8OYolNCPrd52/6vJcZmmfU8kOJVUSAk5eOFN8xi9S\u002BoIxgfojmWjsvibwPR8eCYmv181Da6OplR\u002BxZZCxND9h3qTDlotfGDNJfgt4D1CnmIABPHO7dj7fjaRUSm\u002Bxg45ofVe1jn3yOZk\u002BCzP5y3weWgKlMa8AuLwSX3whb7BTbGDEFDQYyem4hIwBmcRfyV9wMe0J79SNZkb8UnpjuLGy3TszxmkFmu2Eo\u002BIzifKH69yELIkx2BJyN4/TpxRUZlhJ7vkx5Sn7KGXeRrbcmXAqt16HjkUPq9oc8jD8MRkywoz0wlm9Imc2OW9ti67AAzaAOQftda1FJmky9ve2NrIJJjfkMKxRooio4HO/jQ1ZhPTJn4\u002BFnfmbzbPf7z9LnQ73RzNlSNtOSX1yjeu0ZxVl3X/r/sWKUQyDC7uLUkp1Uc9i/Sk/qVo7/UArH6\u002BNwpm2VO7\u002Btle5WU/AHWKqKWcdEvahjD5d8roPO"
 }
