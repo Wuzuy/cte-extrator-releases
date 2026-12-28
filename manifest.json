@@ -1,10 +1,10 @@
 {
-  "versao": "1.1.12",
+  "versao": "1.1.12.1-01",
   "arquivo": "CteExtrator.exe",
-  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.12/CteExtrator.exe",
-  "tamanho": 83903302,
-  "sha256": "fa4eae8e068881736a77fe41479179c2c6fb610c9b582a95703694505ba44afc",
-  "publicadoEm": "2026-12-28T13:01:07Z",
-  "notas": "Login e uso do Portal e do QIVE no seu proprio Google Chrome, pela extensao Ponte Extrator CTE (instalada uma vez em chrome://extensions, modo do desenvolvedor, carregar sem compactacao): a chamada roda na aba do proprio site no Chrome, com a sua sessao e a sua verificacao em duas etapas. O Extrator nao le nem copia cookies, nao abre outro navegador e nao fecha nem altera o seu Chrome. O login pelo WebView2 e a sessao guardada por DPAPI foram removidos; o WebView2 fica so no painel web de acompanhamento. Detalhes e passo a passo no LEIA-ME-1.1.12.txt.",
-  "assinatura": "bSHRRTf5JoBaSvKW0/MJ9uwmTRuSLSb\u002BQ2v62IPNY3dM73jn6\u002BLDMdb6HG8Ot9O4hBPsiNxMO/7k1sa3j0wVzZi7fYPxebUSk3HTHV/uvI9lDTLMA0U6g5qAUOKFBVTiWIi34LO4nLsdLkMhh/QakWhwXSO3NZ6dAFPs9xvFZl9tZtBl6sgmFs\u002BHIt6PrPm8Dxa9/Q4vd00VVDtkSpKmwMtLgc8CFFLGGX8NnMtXwddm6IOOWUrg3fPP\u002BUDZoeadqtIqfdR\u002B03vyLdsDdafaPvMfc6GgMYpLhRfxuxz/akUgkbN4kzHo7oMwQbQe68i7GHaAD0Lme8WrkswpiXeMy\u002BYeMwpgpq8JGpAhXq\u002B9h/93IUGqqzg7PLxCZTW6VuIWvtpYjWJhd2nXNG\u002BUj1PkDH2rgW8ZBZanabkCX1GUXIUeWDcIW6vNAiJj4WC/Boyl38ULCFDnmiDjThkLAwb1cnRsefpYV361kE1ewJHy3nn8anT\u002BNNKsYuL5pMwKf3PE"
+  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.12.1-01/CteExtrator.exe",
+  "tamanho": 83907630,
+  "sha256": "432e81d50b1b4e308168d647c596e32ed607a00bad2f1c3c56dcaadb2f46a38b",
+  "publicadoEm": "2026-12-28T13:16:26Z",
+  "notas": "Aprovacao no Portal sem a pausa fixa de 3 s entre um CT-e e outro: cada CT-e ja e consultado, aprovado e conferido um a um, entao a fila parte direto para o proximo. Continuam confirmacao, aprovacao definitiva um CT-e por vez, releitura para confirmar cada linha, parar na primeira falha e as pausas curtas internas de cada CT-e. Versoes agora no formato base.melhoria.revisao-build (1.1.12.1-01); a janela mostra a versao lida do executavel. Mantem Portal/QIVE pelo seu Chrome com a extensao Ponte Extrator CTE. Detalhes no LEIA-ME-1.1.12.1-01.txt.",
+  "assinatura": "lmu2dPKSOJ3soB76/0S3kUeewC1VpzSvfGmcm9RqNCKeGieomUf0Y/akoKbmzxc8egLEbEn9HHnvxjGLUMKFKKnMJeF4Y\u002BR52q5162DWcvZSw7Ch/LRvRlutrqrRvNAAB9i9gZ3UqUzBMlDqz0Q7WvNY/bil6drVKBdwAdWkuv9kmcbvNEMC1xJ1Xs\u002B4N3LDYm20kQFZ3\u002BAnne1mUIn907ELRP6w/gM5Yqx8HG6AeLv9hyxyMYcBvYr4uPF39/wdTaI7gjbcv4A/LUE/I5xkcfCvHCiR/hlGq/Ti9Z5sIchT9zqS2zas0BwcV0CDhi2BFlFwSXzTJnzZ2VRWP788kq3DaZTSh/2odmE6rP4nRloWLCHxHK/B1dLQVd7y\u002BJGGTk17Wq5HH\u002BKBT1Wty3vnfBEUNdosagL8rhVg0pR637w52eFPuKyWBkb/XJHfflxwIXyg7XTqJNXiyMdn7n/hcwre8IcPihEz\u002BPzL8Y0bf07hCAlC0NGtjYV7SDoKoprp"
 }
