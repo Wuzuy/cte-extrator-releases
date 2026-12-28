@@ -1,10 +1,10 @@
 {
-  "versao": "1.1.12.1-01",
+  "versao": "1.1.12.2-01",
   "arquivo": "CteExtrator.exe",
-  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.12.1-01/CteExtrator.exe",
-  "tamanho": 83907630,
-  "sha256": "432e81d50b1b4e308168d647c596e32ed607a00bad2f1c3c56dcaadb2f46a38b",
-  "publicadoEm": "2026-12-28T13:16:26Z",
-  "notas": "Aprovacao no Portal sem a pausa fixa de 3 s entre um CT-e e outro: cada CT-e ja e consultado, aprovado e conferido um a um, entao a fila parte direto para o proximo. Continuam confirmacao, aprovacao definitiva um CT-e por vez, releitura para confirmar cada linha, parar na primeira falha e as pausas curtas internas de cada CT-e. Versoes agora no formato base.melhoria.revisao-build (1.1.12.1-01); a janela mostra a versao lida do executavel. Mantem Portal/QIVE pelo seu Chrome com a extensao Ponte Extrator CTE. Detalhes no LEIA-ME-1.1.12.1-01.txt.",
-  "assinatura": "lmu2dPKSOJ3soB76/0S3kUeewC1VpzSvfGmcm9RqNCKeGieomUf0Y/akoKbmzxc8egLEbEn9HHnvxjGLUMKFKKnMJeF4Y\u002BR52q5162DWcvZSw7Ch/LRvRlutrqrRvNAAB9i9gZ3UqUzBMlDqz0Q7WvNY/bil6drVKBdwAdWkuv9kmcbvNEMC1xJ1Xs\u002B4N3LDYm20kQFZ3\u002BAnne1mUIn907ELRP6w/gM5Yqx8HG6AeLv9hyxyMYcBvYr4uPF39/wdTaI7gjbcv4A/LUE/I5xkcfCvHCiR/hlGq/Ti9Z5sIchT9zqS2zas0BwcV0CDhi2BFlFwSXzTJnzZ2VRWP788kq3DaZTSh/2odmE6rP4nRloWLCHxHK/B1dLQVd7y\u002BJGGTk17Wq5HH\u002BKBT1Wty3vnfBEUNdosagL8rhVg0pR637w52eFPuKyWBkb/XJHfflxwIXyg7XTqJNXiyMdn7n/hcwre8IcPihEz\u002BPzL8Y0bf07hCAlC0NGtjYV7SDoKoprp"
+  "url": "https://github.com/Wuzuy/cte-extrator-releases/releases/download/v1.1.12.2-01/CteExtrator.exe",
+  "tamanho": 83900936,
+  "sha256": "d43fda3e0f0b97ec595bdf0f37fcba8b00d7ebeb53075055a3b0f36721bbd093",
+  "publicadoEm": "2026-12-28T13:57:05Z",
+  "notas": "Corrige a etapa Control: a versao ofuscada tinha as classes de configuracao do auto.json com propriedades renomeadas, entao o motor lia o arquivo vazio e encerrava sem gravar nada, marcando os CT-es como gravados na hora. Agora o auto.json e lido por completo; se a configuracao vier vazia ou invalida, o Control para com erro e nao marca a etapa. Mantem a aprovacao do Portal sem pausa fixa e o versionamento base.melhoria.revisao-build. Detalhes no LEIA-ME-1.1.12.2-01.txt. IMPORTANTE: confira no Extrator os CT-es que foram marcados como gravados no Control pela 1.1.12/1.1.12.1-01 sem terem sido lancados e desmarque a etapa Control deles.",
+  "assinatura": "Nud9WxsH6YBew3sQC9VrG0p5n42EACGWBUqEvggim9QQ9LA\u002BxlEWingms9VZVTYSTNjBMFcZKNqj2Si\u002BdHObj5PJBa7SEs2jCHh1yWwnCs3HAtuKfHcoriL4n6RbMWSmLEHJ\u002BPRGWILh\u002B3grEgchYmV0XchPG/D9xXoVNKyc7WBDWD5w4aO52lpnFqiqsAn/7A\u002BY4To8N7z8WNlUPj0iEV0bLj7iLwgiw3bzPoq1jsL7lcB7XBOmpG1b4G0zCaxEd4Pv\u002BW7ZU9nGwZZ3yVjpaH/4RJCREhbTOpBu2UgbqOztWPa8DgzM\u002BBPGMBy2MKpEbSY1gp7GFifwa5jtgius57jgP\u002Bt2JPVqAr1s7Uaw5s5KCdFe15t712NAz80ZXfFzpE\u002BREq7qRnL4gL1p5ZJUCDwl1sYTzmFD04DIkja2Q3hYFpOzc2AwX2bB\u002B1lLEJ20OBHH9mQlDcqJj\u002B1ByJi4eez/lTyPIRWr311mXJCDX46ejsTOE9cm8ZPxEHL2uyUx"
 }
